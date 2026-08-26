@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PropertyReg - Secure Property Registration Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#fefcff",
+                        "surface-container-highest": "#d3e4fe",
+                        "outline": "#76777d",
+                        "primary": "#000000",
+                        "secondary": "#0051d5",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#0b1c30",
+                        "on-secondary-fixed-variant": "#003ea8",
+                        "on-background": "#0b1c30",
+                        "surface-bright": "#f8f9ff",
+                        "inverse-surface": "#213145",
+                        "primary-container": "#131b2e",
+                        "surface-variant": "#d3e4fe",
+                        "surface-dim": "#cbdbf5",
+                        "on-tertiary-container": "#009668",
+                        "on-secondary-fixed": "#00174b",
+                        "secondary-fixed-dim": "#b4c5ff",
+                        "secondary-container": "#316bf3",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "surface": "#f8f9ff",
+                        "error": "#ba1a1a",
+                        "background": "#f8f9ff",
+                        "outline-variant": "#c6c6cd",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "tertiary-fixed": "#6ffbbe",
+                        "surface-container-low": "#eff4ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-surface-variant": "#45464d",
+                        "tertiary": "#000000",
+                        "inverse-primary": "#bec6e0",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "primary-fixed": "#dae2fd",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#dce9ff",
+                        "surface-tint": "#565e74",
+                        "on-primary-container": "#7c839b",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#002113",
+                        "surface-container": "#e5eeff",
+                        "tertiary-container": "#002113",
+                        "primary-fixed-dim": "#bec6e0",
+                        "secondary-fixed": "#dbe1ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "margin-desktop": "48px",
+                        "max-width": "1280px",
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "mono-label": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "mono-label": ["13px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .grid-bg {
+            background-size: 24px 24px;
+            background-image:
+                linear-gradient(to right, rgba(203, 213, 225, 0.3) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(203, 213, 225, 0.3) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-on-primary-fixed docked full-width top-0 border-b border-outline-variant dark:border-outline flat no shadows sticky z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto h-20">
+<!-- Brand -->
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-secondary" style="font-size: 32px; font-variation-settings: 'FILL' 1;">account_balance</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">PropertyReg</span>
+</div>
+<!-- Navigation Links (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-lg h-full">
+<a class="h-full flex items-center px-sm text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md" href="#">How It Works</a>
+<a class="h-full flex items-center px-sm text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md" href="#">Services</a>
+<a class="h-full flex items-center px-sm text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md" href="#">Fees</a>
+<a class="h-full flex items-center px-sm text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md" href="#">Help Center</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-md">
+<button class="hidden md:flex px-md py-sm rounded border border-on-surface text-on-surface hover:bg-surface-variant transition-colors font-label-md text-label-md">Sign In</button>
+<button class="px-md py-sm rounded bg-secondary text-on-secondary hover:bg-secondary-container transition-colors font-label-md text-label-md shadow-sm">Start Registration</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative pt-xl pb-margin-desktop px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto grid-bg overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center min-h-[60vh]">
+<!-- Hero Text & Search -->
+<div class="col-span-1 lg:col-span-7 flex flex-col gap-lg z-10">
+<div class="inline-flex items-center gap-sm px-sm py-xs bg-surface-container-low border border-outline-variant rounded w-fit">
+<span class="material-symbols-outlined text-secondary" style="font-size: 16px;">gpp_good</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Secure Government Portal</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+                        Register Your Property Online
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Complete property registration securely, upload documents, make payments, and track your application from anywhere.
+                    </p>
+<!-- Primary CTAs -->
+<div class="flex flex-col sm:flex-row gap-md mt-sm">
+<button class="px-lg py-md rounded bg-secondary text-on-secondary hover:bg-secondary-container transition-colors font-label-md text-label-md flex items-center justify-center gap-sm shadow-md">
+                            Start Property Registration
+                            <span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</button>
+<button class="px-lg py-md rounded border border-outline text-on-surface bg-surface-container-lowest hover:bg-surface-variant transition-colors font-label-md text-label-md flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined" style="font-size: 20px;">search</span>
+                            Search Property
+                        </button>
+</div>
+<!-- Integrated Search Bar -->
+<div class="mt-lg bg-surface-container-lowest border border-outline-variant rounded-lg p-sm flex items-center shadow-sm max-w-xl">
+<span class="material-symbols-outlined text-on-surface-variant px-sm">manage_search</span>
+<input class="flex-grow bg-transparent border-none focus:ring-0 font-body-md text-body-md text-on-surface placeholder-on-surface-variant" placeholder="Search by Property ID, Address, or Owner name..." type="text"/>
+<button class="px-md py-sm bg-surface-container-low text-secondary rounded font-label-md text-label-md hover:bg-surface-variant transition-colors">Locate</button>
+</div>
+</div>
+<!-- Hero Visual -->
+<div class="col-span-1 lg:col-span-5 relative h-[400px] lg:h-[500px] rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest shadow-lg">
+<img class="absolute inset-0 w-full h-full object-cover opacity-90" data-alt="A modern, abstract digital illustration representing property registration and legal documentation. The scene features glowing, geometric shapes resembling isometric buildings and holographic digital ledgers floating in a bright, pristine white space. Soft, high-key lighting creates a professional, secure administrative aesthetic. The color palette primarily uses crisp whites, cool light grays, and prominent accents of deep corporate blue. The mood is efficient, technologically advanced, and highly trustworthy, evoking a secure fintech or legal tech environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdKHBew_JqZwuHf9X_el5YrOW03cjixpQBT2FygwaEv5fs7i1Y8u85VGeUywhF6Z-s7IkC2Ungunc7dJgMC0NRN8SHa78jxoVgkqFOvFEM5R6_aUyoFRmlalKcojsLd5Bs1GW4lB4_QRynb2au-gCwe7k64EJhqjo5Q_lQFswSaSquUMGkYuY2Jm36f6Sv7jC211ZVT1-dLbV7iYGV_MMzWy7zx-c6r3XcTLXN_1Z0z-6PhPHnYWhf"/>
+<!-- Floating UI Elements over image -->
+<div class="absolute top-md right-md bg-surface-container-lowest border border-outline-variant p-sm rounded shadow-md flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 16px;">verified</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface">Verification Status</p>
+<p class="font-mono-label text-mono-label text-on-surface-variant">APPROVED</p>
+</div>
+</div>
+<div class="absolute bottom-md left-md bg-surface-container-lowest border border-outline-variant p-sm rounded shadow-md w-48">
+<div class="flex justify-between items-center mb-xs">
+<p class="font-label-sm text-label-sm text-on-surface">Registration Progress</p>
+<span class="font-mono-label text-mono-label text-secondary">85%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section (Horizontal Timeline) -->
+<section class="py-margin-desktop px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto bg-surface-container-lowest border-t border-outline-variant">
+<div class="mb-xl text-center max-w-2xl mx-auto">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-sm">Structured Registration Process</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">A clear, six-step legal process designed for administrative efficiency and complete transparency.</p>
+</div>
+<!-- Timeline Desktop -->
+<div class="hidden md:block relative pt-lg pb-md">
+<!-- Connecting Line -->
+<div class="absolute top-[48px] left-[8%] right-[8%] h-[2px] bg-outline-variant z-0"></div>
+<div class="grid grid-cols-6 gap-sm relative z-10">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center mb-sm bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">person_add</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Create Account</h3>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center mb-sm bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">id_card</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Verify Identity</h3>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-secondary flex items-center justify-center mb-sm bg-white relative">
+<!-- Pulsing ring for current step -->
+<div class="absolute inset-0 rounded-full border-2 border-secondary animate-ping opacity-20"></div>
+<span class="material-symbols-outlined text-secondary">edit_document</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Enter Details</h3>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center mb-sm bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">upload_file</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Upload Documents</h3>
+</div>
+<!-- Step 5 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center mb-sm bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">payments</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Pay Fees</h3>
+</div>
+<!-- Step 6 -->
+<div class="flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center mb-sm bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">workspace_premium</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Receive Certificate</h3>
+</div>
+</div>
+</div>
+<!-- Timeline Mobile (Vertical) -->
+<div class="md:hidden relative pl-xl">
+<!-- Connecting Line -->
+<div class="absolute left-[24px] top-[24px] bottom-[24px] w-[2px] bg-outline-variant z-0"></div>
+<div class="flex flex-col gap-lg relative z-10">
+<!-- Step 1 -->
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center -ml-[30px] bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">person_add</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Create Account</h3>
+</div>
+<!-- Step 2 -->
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center -ml-[30px] bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">id_card</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Verify Identity</h3>
+</div>
+<!-- Step 3 -->
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest border-2 border-secondary flex items-center justify-center -ml-[30px] bg-white">
+<span class="material-symbols-outlined text-secondary">edit_document</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Enter Details</h3>
+</div>
+<!-- Step 4 -->
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center -ml-[30px] bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">upload_file</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Upload Documents</h3>
+</div>
+<!-- Step 5 -->
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center -ml-[30px] bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">payments</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Pay Fees</h3>
+</div>
+<!-- Step 6 -->
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 shrink-0 rounded-full bg-surface-container-lowest border-2 border-outline-variant flex items-center justify-center -ml-[30px] bg-white">
+<span class="material-symbols-outlined text-on-surface-variant">workspace_premium</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface">Receive Certificate</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Grid Style) -->
+<section class="py-margin-desktop px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto bg-background">
+<div class="mb-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-sm">Administrative Services</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Select the appropriate legal filing procedure for your current property status.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md auto-rows-[200px]">
+<!-- Service 1: Large Card -->
+<div class="md:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow relative overflow-hidden group cursor-pointer flex flex-col justify-between">
+<div class="absolute top-0 right-0 w-32 h-32 bg-surface-container-low rounded-bl-full -mr-8 -mt-8 z-0"></div>
+<div class="relative z-10 flex justify-between items-start">
+<div class="w-12 h-12 rounded bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-size: 24px;">note_add</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant bg-surface px-sm py-xs border border-outline-variant rounded">Est. 14 Days</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-xs group-hover:text-secondary transition-colors">New Registration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Register a newly acquired property or establish initial legal ownership records in the system.</p>
+</div>
+</div>
+<!-- Service 2: Standard Card -->
+<div class="md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow cursor-pointer flex flex-col justify-between group">
+<div class="flex justify-between items-start">
+<div class="w-10 h-10 rounded bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-size: 20px;">sync_alt</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant bg-surface px-sm py-xs border border-outline-variant rounded">Est. 7 Days</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface mb-xs group-hover:text-secondary transition-colors text-lg">Property Transfer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Execute legal transfer of ownership rights.</p>
+</div>
+</div>
+<!-- Service 3: Standard Card -->
+<div class="md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow cursor-pointer flex flex-col justify-between group">
+<div class="flex justify-between items-start">
+<div class="w-10 h-10 rounded bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-size: 20px;">fact_check</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant bg-surface px-sm py-xs border border-outline-variant rounded">Instant</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface mb-xs group-hover:text-secondary transition-colors text-lg">Ownership Verification</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Generate certified digital proof of ownership.</p>
+</div>
+</div>
+<!-- Service 4: Standard Card -->
+<div class="md:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-lg p-lg hover:shadow-md transition-shadow cursor-pointer flex flex-col justify-between group bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNjYmQ1ZTEiIGZpbGwtb3BhY2l0eT0iMC40Ii8+PC9zdmc+')] bg-[length:24px_24px]">
+<div class="flex justify-between items-start bg-white/80 p-sm rounded inline-flex w-fit backdrop-blur-sm">
+<div class="w-10 h-10 rounded bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-size: 20px;">real_estate_agent</span>
+</div>
+<span class="font-mono-label text-mono-label text-on-surface-variant bg-surface px-sm py-xs border border-outline-variant rounded ml-auto self-start bg-white">Est. 21 Days</span>
+</div>
+<div class="bg-white/90 p-md rounded border border-outline-variant mt-auto backdrop-blur-sm">
+<h3 class="font-label-md text-label-md text-on-surface mb-xs group-hover:text-secondary transition-colors text-lg">Commercial Registration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Complex filing for commercial, industrial, or multi-unit properties requiring zoning compliance.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-on-primary-fixed dark:bg-primary-container full-width bottom mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-xl px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto">
+<div class="flex flex-col items-center md:items-start mb-lg md:mb-0">
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-surface-lowest" style="font-size: 24px; font-variation-settings: 'FILL' 1;">account_balance</span>
+<span class="font-headline-md text-headline-md font-bold text-surface-lowest">PropertyReg</span>
+</div>
+<p class="text-on-primary dark:text-on-primary-container font-label-sm text-label-sm">
+                    © 2024 PropertyReg. All rights reserved. Secure Government Portal.
+                </p>
+</div>
+<nav class="flex flex-wrap justify-center gap-md md:gap-lg">
+<a class="text-surface-variant hover:text-white transition-colors font-label-sm text-label-sm" href="#">Services</a>
+<a class="text-surface-variant hover:text-white transition-colors font-label-sm text-label-sm" href="#">Resources</a>
+<a class="text-surface-variant hover:text-white transition-colors font-label-sm text-label-sm" href="#">Legal</a>
+<a class="text-surface-variant hover:text-white transition-colors font-label-sm text-label-sm" href="#">Contact</a>
+<a class="text-surface-variant hover:text-white transition-colors font-label-sm text-label-sm" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+</body></html>

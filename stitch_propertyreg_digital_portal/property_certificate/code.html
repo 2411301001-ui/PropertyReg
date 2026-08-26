@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Property Registration Certificate - PropertyReg</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed": "#131b2e",
+                      "on-error-container": "#93000a",
+                      "on-secondary-container": "#fefcff",
+                      "surface-container-highest": "#d3e4fe",
+                      "outline": "#76777d",
+                      "primary": "#000000",
+                      "secondary": "#0051d5",
+                      "on-secondary": "#ffffff",
+                      "on-surface": "#0b1c30",
+                      "on-secondary-fixed-variant": "#003ea8",
+                      "on-background": "#0b1c30",
+                      "surface-bright": "#f8f9ff",
+                      "inverse-surface": "#213145",
+                      "primary-container": "#131b2e",
+                      "surface-variant": "#d3e4fe",
+                      "surface-dim": "#cbdbf5",
+                      "on-tertiary-container": "#009668",
+                      "on-secondary-fixed": "#00174b",
+                      "secondary-fixed-dim": "#b4c5ff",
+                      "secondary-container": "#316bf3",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "surface": "#f8f9ff",
+                      "error": "#ba1a1a",
+                      "background": "#f8f9ff",
+                      "outline-variant": "#c6c6cd",
+                      "on-tertiary-fixed-variant": "#005236",
+                      "tertiary-fixed": "#6ffbbe",
+                      "surface-container-low": "#eff4ff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "on-surface-variant": "#45464d",
+                      "tertiary": "#000000",
+                      "inverse-primary": "#bec6e0",
+                      "tertiary-fixed-dim": "#4edea3",
+                      "primary-fixed": "#dae2fd",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "surface-tint": "#565e74",
+                      "on-primary-container": "#7c839b",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#002113",
+                      "surface-container": "#e5eeff",
+                      "tertiary-container": "#002113",
+                      "primary-fixed-dim": "#bec6e0",
+                      "secondary-fixed": "#dbe1ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "margin-desktop": "48px",
+                      "max-width": "1280px",
+                      "xs": "4px",
+                      "gutter": "24px",
+                      "xl": "32px",
+                      "base": "4px",
+                      "md": "16px"
+              },
+              "fontFamily": {
+                      "mono-label": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "mono-label": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.03em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-on-primary-fixed border-b border-outline-variant dark:border-outline docked full-width top-0 z-50">
+<div class="flex justify-between items-center px-margin-desktop w-full max-w-max-width mx-auto h-[72px]">
+<div class="flex items-center gap-md">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">PropertyReg</span>
+</div>
+<nav class="hidden md:flex gap-gutter items-center h-full">
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md h-full flex items-center border-b-2 border-transparent" href="#">How It Works</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md h-full flex items-center border-b-2 border-transparent" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md h-full flex items-center border-b-2 border-transparent" href="#">Fees</a>
+<a class="text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-md text-label-md h-full flex items-center border-b-2 border-transparent" href="#">Help Center</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="font-label-md text-label-md text-secondary hover:bg-surface-container-low px-md py-sm rounded-lg transition-colors border border-transparent">Sign In</button>
+<button class="font-label-md text-label-md bg-secondary text-on-secondary px-lg py-sm rounded-lg hover:bg-secondary-container transition-colors shadow-sm">Start Registration</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-max-width mx-auto px-margin-desktop py-xl">
+<!-- Action Bar -->
+<div class="flex justify-between items-center mb-xl">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Certificate Preview</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">Official digital copy of your property registration.</p>
+</div>
+<div class="flex gap-sm">
+<button class="flex items-center gap-xs font-label-md text-label-md bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 20px;">print</span>
+                    Print
+                </button>
+<button class="flex items-center gap-xs font-label-md text-label-md bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 20px;">verified</span>
+                    Verify Authenticity
+                </button>
+<button class="flex items-center gap-xs font-label-md text-label-md bg-secondary text-on-secondary px-md py-sm rounded-lg hover:bg-secondary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 20px;">download</span>
+                    Download PDF
+                </button>
+</div>
+</div>
+<!-- Certificate Container -->
+<div class="bg-surface-container-lowest border border-outline-variant shadow-md rounded-xl p-xl mx-auto max-w-4xl relative overflow-hidden">
+<!-- Watermark / Background Pattern -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: repeating-linear-gradient(45deg, #0b1c30 0, #0b1c30 1px, transparent 0, transparent 50%); background-size: 20px 20px;"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.02] pointer-events-none">
+<span class="material-symbols-outlined text-[400px] text-primary">account_balance</span>
+</div>
+<!-- Certificate Header -->
+<div class="text-center border-b-2 border-surface-container-high pb-lg mb-lg relative z-10">
+<div class="flex justify-center mb-md">
+<img class="w-24 h-24 object-contain" data-alt="A highly detailed vector illustration of a traditional government seal, featuring scales of justice and stylized architecture. The design is rendered in crisp, monochromatic navy blue on a pure white background, embodying authority and institutional trust. The style is flat and modern, avoiding gradients or complex shading. The seal is perfectly circular and symmetrically balanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWoVSzyfj6SywIapnl_x99DetSgf7KK8Fz-XFHzQq45qEWqQoYR6K8rM6_48j-5BlO-Rmm6UBLZHVK7cfIjr1jEWBKOoljl1LOoA9oF6oCeBl-27uQRqJaaox0EDInhqTuGYZa3vsfGGTwU9IBtmYd1K_vt5wAx1bXgAHnUC8FEN48W0uwp5KnHfhxsT9qPJf15shmE0qR0zOqLYIb1IGJ2Grx0w8VVo48Ejsk526NC5_FkZJFVLgB"/>
+</div>
+<h2 class="font-display-lg text-display-lg text-primary uppercase tracking-widest mb-sm">Property Registration Certificate</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">Issued by the Central Property Registration Authority</p>
+</div>
+<!-- Certificate Body -->
+<div class="grid grid-cols-12 gap-gutter mb-xl relative z-10">
+<!-- Left Column: Details -->
+<div class="col-span-8 bg-surface p-lg border border-outline-variant rounded-lg">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-md pb-sm border-b border-outline-variant">Registration Details</h3>
+<div class="grid grid-cols-2 gap-y-md gap-x-lg">
+<div>
+<p class="font-mono-label text-mono-label text-on-surface-variant uppercase tracking-wider mb-xs">Certificate Number</p>
+<p class="font-body-lg text-body-lg text-on-surface font-medium">CERT-2024-8849-XYZ</p>
+</div>
+<div>
+<p class="font-mono-label text-mono-label text-on-surface-variant uppercase tracking-wider mb-xs">Registration Number</p>
+<p class="font-body-lg text-body-lg text-on-surface font-medium">REG-992-441-A</p>
+</div>
+<div class="col-span-2">
+<p class="font-mono-label text-mono-label text-on-surface-variant uppercase tracking-wider mb-xs">Owner Name</p>
+<p class="font-body-lg text-body-lg text-on-surface font-medium text-xl">Eleanor Vance</p>
+</div>
+<div class="col-span-2">
+<p class="font-mono-label text-mono-label text-on-surface-variant uppercase tracking-wider mb-xs">Property Address</p>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                                Unit 402, The Belvedere,<br/>
+                                1459 Highland Avenue,<br/>
+                                Metropolitan District, 90210
+                            </p>
+</div>
+<div>
+<p class="font-mono-label text-mono-label text-on-surface-variant uppercase tracking-wider mb-xs">Property ID (UPIN)</p>
+<p class="font-body-md text-body-md text-on-surface">P-8472-911-30X</p>
+</div>
+<div>
+<p class="font-mono-label text-mono-label text-on-surface-variant uppercase tracking-wider mb-xs">Registration Date</p>
+<p class="font-body-md text-body-md text-on-surface">October 24, 2024</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Verification -->
+<div class="col-span-4 flex flex-col gap-lg">
+<!-- QR Code -->
+<div class="bg-surface p-md border border-outline-variant rounded-lg flex flex-col items-center justify-center text-center h-full">
+<img class="w-32 h-32 mb-sm object-contain mix-blend-multiply" data-alt="A clean, high-contrast, black and white QR code centered on a pure white square background. The QR code features sharp, distinct geometric modules with no blurring or artifacts. It is styled to look like a functional, modern scannable code used for document verification in a high-security context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGBrfDl5MOVYPKX6ktwSqqJEgIOFmdNE7wwV-_jsh60YDxms3b6KlVQ-5XgXyaIZg_4fPYAas3wtTC9lrRUaz_j8tryhO6YOR0JbpdjJFfAY-DUNrqSyP3-DVMCFe_OC0CjIltYmFU_qO-uBAIVb9F-Pe8A2l94HwhO_LCQfCdLcptrDEB7rKxu1ooMT5GX8K22YTjYrpc_nyZMKrzr7f3WFgOYmnQ4WFArBtlUlnijGtdn6DUbnpc"/>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Scan to Verify</p>
+<p class="font-mono-label text-mono-label text-on-surface-variant mt-xs">ID: V-774-8Q</p>
+</div>
+<!-- Digital Signature -->
+<div class="bg-surface p-md border border-outline-variant rounded-lg text-center flex flex-col items-center justify-end h-full">
+<img class="w-40 h-16 mb-2 object-contain mix-blend-multiply opacity-80" data-alt="A flowing, elegant digital signature graphic rendered in crisp navy blue ink. The signature looks like a fluid, handwritten cursive name, positioned centrally on a clean white background. It represents official authorization and adds a touch of human authenticity to an otherwise strict institutional document. The lines are smooth and varied in thickness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5NCMcs42dntOG-sUygo8FAaZ7XNtfRfm2_oQk5X1iKNt4_x048DrFLSzl-mWBUG2o0sNhvAU5ZcSFGrjv4AKv_yQuO93_fgEHoYFg_4dedxHBn9Ptixx18yR5YF5eEjWxQnue2U4UdU19X40-OnT0o_SQq39Lj5POP7d5FFx1DYiGGVB8UYgbb06_Tc0IR0CN34jSviM5WWWoUVM2ay4JGbr6csiD_itdlllkGl65iWUBj2MTv1Zc"/>
+<div class="w-full h-px bg-outline-variant mb-sm"></div>
+<p class="font-label-md text-label-md text-on-surface">Chief Registrar</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Central Authority</p>
+</div>
+</div>
+</div>
+<!-- Certificate Footer -->
+<div class="text-center mt-lg relative z-10">
+<p class="font-label-sm text-label-sm text-on-surface-variant">This document is a certified digital copy of the original entry in the Property Register.<br/>Any unauthorized alteration constitutes a legal offense.</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-on-primary-fixed dark:bg-primary-container text-on-primary dark:text-on-primary-container full-width bottom mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-xl px-margin-desktop w-full max-w-max-width mx-auto">
+<div class="mb-md md:mb-0">
+<span class="font-headline-md text-headline-md font-bold text-surface-lowest">PropertyReg</span>
+<p class="font-label-sm text-label-sm text-surface-variant mt-sm">© 2024 PropertyReg. All rights reserved. Secure Government Portal.</p>
+</div>
+<nav class="flex gap-lg font-body-md text-body-md">
+<a class="text-surface-variant hover:text-white transition-colors" href="#">Services</a>
+<a class="text-surface-variant hover:text-white transition-colors" href="#">Resources</a>
+<a class="text-surface-variant hover:text-white transition-colors" href="#">Legal</a>
+<a class="text-surface-variant hover:text-white transition-colors" href="#">Contact</a>
+<a class="text-surface-variant hover:text-white transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+</body></html>

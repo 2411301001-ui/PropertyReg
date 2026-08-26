@@ -1,0 +1,12 @@
+{
+  "name": "propertyreg-digital-portal",
+  "version": "1.0.0",
+  "description": "Property Registration Digital Portal - React (Vite) & Node.js Backend",
+  "scripts": {
+    "server": "cd server && npm start",
+    "server:dev": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "start": "node server/server.js"
+  }
+}

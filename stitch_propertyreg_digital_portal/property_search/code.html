@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Property Search - PropertyReg</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed": "#131b2e",
+                      "on-error-container": "#93000a",
+                      "on-secondary-container": "#fefcff",
+                      "surface-container-highest": "#d3e4fe",
+                      "outline": "#76777d",
+                      "primary": "#000000",
+                      "secondary": "#0051d5",
+                      "on-secondary": "#ffffff",
+                      "on-surface": "#0b1c30",
+                      "on-secondary-fixed-variant": "#003ea8",
+                      "on-background": "#0b1c30",
+                      "surface-bright": "#f8f9ff",
+                      "inverse-surface": "#213145",
+                      "primary-container": "#131b2e",
+                      "surface-variant": "#d3e4fe",
+                      "surface-dim": "#cbdbf5",
+                      "on-tertiary-container": "#009668",
+                      "on-secondary-fixed": "#00174b",
+                      "secondary-fixed-dim": "#b4c5ff",
+                      "secondary-container": "#316bf3",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "surface": "#f8f9ff",
+                      "error": "#ba1a1a",
+                      "background": "#f8f9ff",
+                      "outline-variant": "#c6c6cd",
+                      "on-tertiary-fixed-variant": "#005236",
+                      "tertiary-fixed": "#6ffbbe",
+                      "surface-container-low": "#eff4ff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "on-surface-variant": "#45464d",
+                      "tertiary": "#000000",
+                      "inverse-primary": "#bec6e0",
+                      "tertiary-fixed-dim": "#4edea3",
+                      "primary-fixed": "#dae2fd",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "surface-tint": "#565e74",
+                      "on-primary-container": "#7c839b",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#002113",
+                      "surface-container": "#e5eeff",
+                      "tertiary-container": "#002113",
+                      "primary-fixed-dim": "#bec6e0",
+                      "secondary-fixed": "#dbe1ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "margin-desktop": "48px",
+                      "max-width": "1280px",
+                      "xs": "4px",
+                      "gutter": "24px",
+                      "xl": "32px",
+                      "base": "4px",
+                      "md": "16px"
+              },
+              "fontFamily": {
+                      "mono-label": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "mono-label": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.03em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .scrollbar-hide {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest border-b border-outline-variant full-width sticky top-0 z-50">
+<div class="flex justify-between items-center px-margin-desktop w-full max-w-max-width mx-auto h-20">
+<div class="flex items-center gap-lg">
+<a class="font-headline-md text-headline-md font-bold text-primary tracking-tight" href="#">PropertyReg</a>
+<!-- Search Bar on Left -->
+<div class="hidden md:flex items-center bg-surface-container-low rounded-full px-4 py-2 border border-outline-variant ml-lg w-64 focus-within:border-secondary focus-within:ring-2 focus-within:ring-secondary/20 transition-all">
+<span class="material-symbols-outlined text-on-surface-variant mr-2" style="font-size: 20px;">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md font-body-md w-full p-0 text-on-surface placeholder:text-on-surface-variant/70" placeholder="Search registry..." type="text"/>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">How It Works</a>
+<!-- Active Navigation: Services (assuming Search falls under services) -->
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 hover:text-secondary transition-colors" href="#">Services</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Fees</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Help Center</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="font-label-md text-label-md text-on-surface bg-surface-container-lowest border border-on-surface px-4 py-2 rounded transition-colors hover:bg-surface-container-low">Sign In</button>
+<button class="font-label-md text-label-md bg-secondary text-on-secondary px-4 py-2 rounded transition-colors hover:bg-on-secondary-fixed-variant active:scale-95 duration-150 shadow-sm hover:shadow-md">Start Registration</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col md:flex-row max-w-max-width mx-auto w-full px-margin-mobile md:px-margin-desktop py-xl gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-64 flex-shrink-0 mb-xl md:mb-0">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md sticky top-28 shadow-sm">
+<div class="flex items-center justify-between mb-md pb-sm border-b border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-on-surface">Filters</h2>
+<button class="font-label-sm text-label-sm text-secondary hover:underline">Clear all</button>
+</div>
+<div class="space-y-lg">
+<!-- State/Region -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm">State/Region</label>
+<select class="w-full h-12 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary text-body-md font-body-md px-3 text-on-surface">
+<option value="">All Regions</option>
+<option value="nr">Northern Region</option>
+<option value="sr">Southern Region</option>
+</select>
+</div>
+<!-- District -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm">District</label>
+<select class="w-full h-12 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary text-body-md font-body-md px-3 text-on-surface">
+<option value="">All Districts</option>
+<option value="d1">District 1</option>
+<option value="d2">District 2</option>
+</select>
+</div>
+<!-- City -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm">City</label>
+<input class="w-full h-12 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary text-body-md font-body-md px-3 text-on-surface" placeholder="Enter city name" type="text"/>
+</div>
+<!-- Property Type -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm">Property Type</label>
+<div class="space-y-2 mt-2">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="rounded border-outline-variant text-secondary focus:ring-secondary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Residential</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="rounded border-outline-variant text-secondary focus:ring-secondary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Commercial</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="rounded border-outline-variant text-secondary focus:ring-secondary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Agricultural</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="rounded border-outline-variant text-secondary focus:ring-secondary" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Industrial</span>
+</label>
+</div>
+</div>
+<!-- Registration Status -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm">Registration Status</label>
+<select class="w-full h-12 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary text-body-md font-body-md px-3 text-on-surface">
+<option value="">Any Status</option>
+<option value="registered">Registered</option>
+<option value="pending">Pending</option>
+<option value="disputed">Disputed</option>
+</select>
+</div>
+<button class="w-full font-label-md text-label-md bg-secondary text-on-secondary py-3 rounded transition-colors hover:bg-on-secondary-fixed-variant mt-sm">Apply Filters</button>
+</div>
+</div>
+</aside>
+<!-- Main Search Area -->
+<div class="flex-grow flex flex-col gap-xl">
+<!-- Search Header & Tabs -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-lg shadow-sm">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-sm tracking-tight">Property Search</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl">Search the public registry for property records, ownership details, and registration status.</p>
+<!-- Search Mode Tabs -->
+<div class="flex border-b border-outline-variant mb-lg overflow-x-auto scrollbar-hide">
+<button class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-3 px-4 whitespace-nowrap">Property ID</button>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-3 px-4 whitespace-nowrap transition-colors">Address</button>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-3 px-4 whitespace-nowrap transition-colors">Owner Name</button>
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-3 px-4 whitespace-nowrap transition-colors">Survey Number</button>
+</div>
+<!-- Primary Search Input -->
+<div class="flex flex-col md:flex-row gap-md">
+<div class="flex-grow relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">tag</span>
+<input class="w-full h-14 pl-12 pr-4 bg-surface rounded border border-outline-variant focus:border-secondary focus:ring-1 focus:ring-secondary text-body-lg font-body-lg text-on-surface placeholder:text-on-surface-variant/60" placeholder="Enter 12-digit Property ID (e.g., PR-2024-8901)" type="text"/>
+</div>
+<button class="h-14 px-8 font-label-md text-label-md bg-primary text-on-primary rounded hover:bg-on-surface transition-colors whitespace-nowrap shadow-sm">Search Records</button>
+</div>
+</div>
+<!-- Search Results -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+<div class="p-md border-b border-outline-variant bg-surface-bright flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-on-surface">Search Results <span class="text-on-surface-variant font-body-md text-body-md ml-2">(4 records found)</span></h3>
+<div class="flex items-center gap-2">
+<button class="p-2 text-on-surface-variant hover:bg-surface-variant rounded transition-colors" title="List View">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">view_list</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-variant rounded transition-colors" title="Grid View">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse min-w-[800px]">
+<thead>
+<tr class="bg-primary text-on-primary">
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant">Property ID</th>
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant">Address</th>
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant">Type</th>
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant">Area (sq m)</th>
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant">Status</th>
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant">Reg Date</th>
+<th class="py-3 px-4 font-label-md text-label-md font-semibold border-b border-outline-variant text-right">Action</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<!-- Row 1 -->
+<tr class="border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors group">
+<td class="py-3 px-4 font-mono-label text-mono-label text-secondary">PR-2024-8901</td>
+<td class="py-3 px-4 text-on-surface max-w-[250px] truncate">124 Maple Avenue, District 1, North Region</td>
+<td class="py-3 px-4 text-on-surface-variant">Residential</td>
+<td class="py-3 px-4 text-on-surface-variant">450</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-on-tertiary-container/10 text-on-tertiary-container border border-on-tertiary-container/20">
+                                        Registered
+                                    </span>
+</td>
+<td class="py-3 px-4 text-on-surface-variant">Oct 12, 2023</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm border border-outline text-on-surface px-3 py-1.5 rounded hover:bg-surface-variant transition-colors bg-surface-container-lowest">View Details</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors group">
+<td class="py-3 px-4 font-mono-label text-mono-label text-secondary">PR-2023-4422</td>
+<td class="py-3 px-4 text-on-surface max-w-[250px] truncate">Plot 8, Industrial Park B, South Region</td>
+<td class="py-3 px-4 text-on-surface-variant">Industrial</td>
+<td class="py-3 px-4 text-on-surface-variant">2,500</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-error-container text-on-error-container border border-error-container">
+                                        Disputed
+                                    </span>
+</td>
+<td class="py-3 px-4 text-on-surface-variant">Mar 05, 2022</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm border border-outline text-on-surface px-3 py-1.5 rounded hover:bg-surface-variant transition-colors bg-surface-container-lowest">View Details</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors group">
+<td class="py-3 px-4 font-mono-label text-mono-label text-secondary">PR-2024-9102</td>
+<td class="py-3 px-4 text-on-surface max-w-[250px] truncate">78 Oak Street, District 2, East Region</td>
+<td class="py-3 px-4 text-on-surface-variant">Commercial</td>
+<td class="py-3 px-4 text-on-surface-variant">1,200</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-surface-variant text-on-surface-variant border border-outline-variant">
+                                        Pending
+                                    </span>
+</td>
+<td class="py-3 px-4 text-on-surface-variant">Jan 18, 2024</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm border border-outline text-on-surface px-3 py-1.5 rounded hover:bg-surface-variant transition-colors bg-surface-container-lowest">View Details</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-3 px-4 font-mono-label text-mono-label text-secondary">PR-2021-1156</td>
+<td class="py-3 px-4 text-on-surface max-w-[250px] truncate">Farm 42, Valley Road, West Region</td>
+<td class="py-3 px-4 text-on-surface-variant">Agricultural</td>
+<td class="py-3 px-4 text-on-surface-variant">15,000</td>
+<td class="py-3 px-4">
+<span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-on-tertiary-container/10 text-on-tertiary-container border border-on-tertiary-container/20">
+                                        Registered
+                                    </span>
+</td>
+<td class="py-3 px-4 text-on-surface-variant">Nov 22, 2021</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm border border-outline text-on-surface px-3 py-1.5 rounded hover:bg-surface-variant transition-colors bg-surface-container-lowest">View Details</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-md border-t border-outline-variant bg-surface-bright flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Showing 1 to 4 of 4 results</span>
+<div class="flex gap-1">
+<button class="p-1 border border-outline-variant rounded text-on-surface-variant disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined" style="font-size: 18px;">chevron_left</span>
+</button>
+<button class="p-1 border border-outline-variant rounded bg-primary text-on-primary font-label-sm w-8 h-8 flex items-center justify-center">1</button>
+<button class="p-1 border border-outline-variant rounded text-on-surface-variant disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined" style="font-size: 18px;">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-on-primary-fixed mt-auto full-width bottom">
+<div class="flex flex-col md:flex-row justify-between items-center py-xl px-margin-desktop w-full max-w-max-width mx-auto">
+<div class="mb-lg md:mb-0 flex flex-col items-center md:items-start gap-md">
+<span class="font-headline-md text-headline-md font-bold text-surface-lowest">PropertyReg</span>
+<p class="font-body-md text-body-md text-on-primary/80 max-w-sm text-center md:text-left">
+                    © 2024 PropertyReg. All rights reserved. Secure Government Portal.
+                </p>
+</div>
+<nav class="flex flex-wrap justify-center gap-x-lg gap-y-sm">
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Services</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Resources</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Legal</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+</body></html>

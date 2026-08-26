@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Identity Verification - PropertyReg</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed": "#131b2e",
+                      "on-error-container": "#93000a",
+                      "on-secondary-container": "#fefcff",
+                      "surface-container-highest": "#d3e4fe",
+                      "outline": "#76777d",
+                      "primary": "#000000",
+                      "secondary": "#0051d5",
+                      "on-secondary": "#ffffff",
+                      "on-surface": "#0b1c30",
+                      "on-secondary-fixed-variant": "#003ea8",
+                      "on-background": "#0b1c30",
+                      "surface-bright": "#f8f9ff",
+                      "inverse-surface": "#213145",
+                      "primary-container": "#131b2e",
+                      "surface-variant": "#d3e4fe",
+                      "surface-dim": "#cbdbf5",
+                      "on-tertiary-container": "#009668",
+                      "on-secondary-fixed": "#00174b",
+                      "secondary-fixed-dim": "#b4c5ff",
+                      "secondary-container": "#316bf3",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "surface": "#f8f9ff",
+                      "error": "#ba1a1a",
+                      "background": "#f8f9ff",
+                      "outline-variant": "#c6c6cd",
+                      "on-tertiary-fixed-variant": "#005236",
+                      "tertiary-fixed": "#6ffbbe",
+                      "surface-container-low": "#eff4ff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "on-surface-variant": "#45464d",
+                      "tertiary": "#000000",
+                      "inverse-primary": "#bec6e0",
+                      "tertiary-fixed-dim": "#4edea3",
+                      "primary-fixed": "#dae2fd",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "surface-tint": "#565e74",
+                      "on-primary-container": "#7c839b",
+                      "on-error": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#002113",
+                      "surface-container": "#e5eeff",
+                      "tertiary-container": "#002113",
+                      "primary-fixed-dim": "#bec6e0",
+                      "secondary-fixed": "#dbe1ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "margin-desktop": "48px",
+                      "max-width": "1280px",
+                      "xs": "4px",
+                      "gutter": "24px",
+                      "xl": "32px",
+                      "base": "4px",
+                      "md": "16px"
+              },
+              "fontFamily": {
+                      "mono-label": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "mono-label": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.03em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface-bright text-on-surface min-h-screen flex flex-col">
+<!-- Header -->
+<header class="bg-surface-container-lowest border-b border-outline-variant py-md px-margin-mobile md:px-margin-desktop flex justify-center items-center">
+<h1 class="font-headline-md text-headline-md font-bold text-primary">PropertyReg</h1>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex items-center justify-center py-xl px-margin-mobile md:px-margin-desktop">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl w-full max-w-2xl p-lg md:p-xl shadow-[0px_10px_15px_-3px_rgba(15,23,42,0.15)]">
+<div class="text-center mb-xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-sm" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-xs">Identity Verification</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">To secure your property records, we require identity verification in accordance with government regulations.</p>
+</div>
+<!-- Timeline -->
+<div class="flex items-center justify-between mb-xl px-md">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-[#10B981] flex items-center justify-center mb-xs">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-[#10B981]">Account</span>
+</div>
+<div class="flex-grow h-0.5 bg-[#10B981] mx-xs"></div>
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full border-2 border-secondary flex items-center justify-center mb-xs relative">
+<div class="absolute inset-0 rounded-full border-2 border-secondary animate-ping opacity-75"></div>
+<span class="font-label-sm text-label-sm text-secondary">2</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Identity</span>
+</div>
+<div class="flex-grow h-0.5 bg-outline-variant mx-xs"></div>
+<div class="flex flex-col items-center opacity-50">
+<div class="w-8 h-8 rounded-full border-2 border-outline-variant flex items-center justify-center mb-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">3</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Review</span>
+</div>
+</div>
+<form class="space-y-xl">
+<!-- ID Details -->
+<div class="space-y-md">
+<h3 class="font-headline-md text-headline-md text-primary pb-sm border-b border-outline-variant">Document Details</h3>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="id-type">Government ID Type</label>
+<select class="w-full h-12 bg-surface-bright border border-[#CBD5E1] rounded-DEFAULT px-sm font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none transition-all" id="id-type">
+<option value="">Select ID Type</option>
+<option value="passport">National Passport</option>
+<option value="driver_license">Driver's License</option>
+<option value="national_id">National Identity Card</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="id-number">ID Number</label>
+<input class="w-full h-12 bg-surface-bright border border-[#CBD5E1] rounded-DEFAULT px-sm font-body-md text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none transition-all" id="id-number" placeholder="Enter ID Number" type="text"/>
+</div>
+</div>
+<!-- Document Upload -->
+<div class="space-y-md">
+<h3 class="font-headline-md text-headline-md text-primary pb-sm border-b border-outline-variant">Upload ID Document</h3>
+<div class="border-2 border-dashed border-outline-variant rounded-lg p-lg text-center bg-surface-bright hover:border-secondary transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-outline-variant text-4xl mb-sm group-hover:text-secondary transition-colors">cloud_upload</span>
+<p class="font-label-md text-label-md text-on-surface mb-xs">Drag and drop your ID document here</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-md">Supported formats: JPG, PNG, PDF (Max 5MB)</p>
+<button class="bg-white border border-[#0F172A] text-[#0F172A] px-md py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">Browse Files</button>
+</div>
+</div>
+<!-- Selfie Verification -->
+<div class="space-y-md">
+<h3 class="font-headline-md text-headline-md text-primary pb-sm border-b border-outline-variant">Selfie Verification</h3>
+<div class="flex items-center gap-md p-md bg-surface-container-low rounded-lg border border-outline-variant">
+<div class="w-24 h-24 bg-surface-variant rounded-full flex items-center justify-center shrink-0 border border-outline">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">photo_camera</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface mb-xs">Take a photo to verify your identity</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-sm">Please ensure your face is clearly visible and in good lighting.</p>
+<button class="bg-secondary text-white px-md py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-on-secondary-fixed-variant transition-colors focus:ring-2 focus:ring-offset-2 focus:ring-[#0F172A]" type="button">Open Camera</button>
+</div>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="flex flex-wrap justify-center gap-md py-md">
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-lg">lock</span>
+<span class="font-label-sm text-label-sm">256-bit SSL</span>
+</div>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-lg">verified_user</span>
+<span class="font-label-sm text-label-sm">Government Trust</span>
+</div>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-lg">policy</span>
+<span class="font-label-sm text-label-sm">GDPR Compliant</span>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-md border-t border-outline-variant flex justify-end gap-sm">
+<button class="bg-white border border-[#0F172A] text-[#0F172A] px-lg py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">Save Draft</button>
+<button class="bg-[#2563EB] text-white px-lg py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-[#1D4ED8] transition-colors focus:ring-2 focus:ring-offset-2 focus:ring-[#0F172A]" type="submit">Submit for Verification</button>
+</div>
+</form>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-on-primary-fixed flex flex-col md:flex-row justify-between items-center py-xl px-margin-desktop w-full max-w-max-width mx-auto">
+<p class="font-body-md text-body-md text-on-primary mb-md md:mb-0">© 2024 PropertyReg. All rights reserved. Secure Government Portal.</p>
+<div class="flex gap-md">
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-surface-variant hover:text-white transition-colors" href="#">Legal</a>
+</div>
+</footer>
+</body></html>
